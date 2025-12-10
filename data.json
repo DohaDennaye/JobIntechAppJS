@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "prenom": "Amina",
+    "nom": "Karimi",
+    "email": "amina.karimi@gmail.com",
+    "tel": "0623456789",
+    "dateNaissance": "2004-10-02",
+    "diplome": "Baccalauréat Sciences Expérimentales",
+    "formation": "JobInTech Développement Web",
+    "photo": null
+  },
+  {
+    "id": 2,
+    "prenom": "Youssef",
+    "nom": "El Amrani",
+    "email": "youssef.elamrani@gmail.com",
+    "tel": "0611223344",
+    "dateNaissance": "2003-07-11",
+    "diplome": "Licence Informatique",
+    "formation": "JobInTech Développement Web",
+    "photo": null
+  }
+]

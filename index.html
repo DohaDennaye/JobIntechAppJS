@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestion des Inscrits - JobInTech</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Gestion des Inscrits - JobInTech</h1>
+    <div>
+      <button id="btnAdd" class="primary">Ajouter un étudiant</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Formulaire d'ajout / modification -->
+    <section id="formSection" class="card hidden" aria-hidden="true">
+      <h2 id="formTitle">Ajouter un étudiant</h2>
+      <form id="studentForm" autocomplete="off">
+        <input type="hidden" id="studentId">
+
+        <label for="prenom">Prénom :</label>
+        <input type="text" id="prenom" required placeholder="Prénom">
+
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" required placeholder="Nom de famille">
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" required placeholder="exemple@mail.com">
+
+        <label for="tel">Téléphone :</label>
+        <input type="tel" id="tel" required placeholder="06XXXXXXXX">
+
+        <label for="dateNaissance">Date de naissance :</label>
+        <input type="date" id="dateNaissance" required>
+
+        <label for="diplome">Dernier diplôme :</label>
+        <input type="text" id="diplome" required placeholder="Baccalauréat, Licence...">
+
+        <label for="formation">Formation suivie :</label>
+        <input type="text" id="formation" required placeholder="JobInTech Développement Web">
+
+        <label for="photo">Photo (URL) :</label>
+        <input type="url" id="photo" placeholder="https://... ou laisser vide">
+
+        <div class="form-actions">
+          <button type="submit" class="primary">Enregistrer</button>
+          <button id="cancelBtn" type="button" class="muted">Annuler</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Liste des étudiants -->
+    <section id="studentsList" aria-live="polite" class="grid"></section>
+  </main>
+
+  <!-- Panneau latéral de détail -->
+  <aside id="detailPanel" class="panel hidden" aria-hidden="true">
+    <button id="closeDetail" aria-label="Fermer">✕</button>
+    <img id="detailPhoto" alt="Photo étudiant">
+    <h3 id="detailName"></h3>
+    <p><strong>Email :</strong> <span id="detailEmail"></span></p>
+    <p><strong>Téléphone :</strong> <span id="detailTel"></span></p>
+    <p><strong>Date de naissance :</strong> <span id="detailDate"></span></p>
+    <p><strong>Diplôme :</strong> <span id="detailDiplome"></span></p>
+    <p><strong>Formation :</strong> <span id="detailFormation"></span></p>
+
+    <div class="panel-actions">
+      <button id="editBtn" class="primary">Modifier</button>
+      <button id="deleteBtn" class="danger">Supprimer</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <small>Application demo — fichier local data.json • Responsive</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

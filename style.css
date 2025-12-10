@@ -1,0 +1,73 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#1abc9c;
+  --dark:#2c3e50;
+  --muted:#6b7280;
+  --danger:#e74c3c;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  background:var(--bg);
+  color:var(--dark);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+.topbar{
+  background:linear-gradient(90deg,var(--dark),#354a63);
+  color:#fff;
+  padding:18px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.topbar h1{font-size:18px;margin:0}
+.container{
+  max-width:1100px;
+  margin:18px auto;
+  width:92%;
+  display:grid;
+  grid-template-columns: 1fr 320px;
+  gap:20px;
+  align-items:start;
+}
+/* when narrow screens, single column */
+@media (max-width:900px){
+  .container{grid-template-columns:1fr}
+  #detailPanel{position:relative; width:100%}
+}
+.card{background:var(--card); padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(12,12,12,0.06)}
+.hidden{display:none}
+.grid{display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:14px}
+
+/* student card */
+.student-card{padding:14px; border-radius:10px; display:flex; gap:12px; align-items:center; cursor:pointer; transition:transform .18s ease, box-shadow .18s}
+.student-card:hover{transform:translateY(-6px); box-shadow:0 10px 30px rgba(12,12,12,0.08)}
+.student-card img{width:64px; height:64px; object-fit:cover; border-radius:8px; background:#eee}
+.student-card h4{margin:0;font-size:16px}
+.student-card p{margin:0;color:var(--muted);font-size:13px}
+
+/* form */
+form label{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+form input{width:100%; padding:8px 10px; margin-top:6px; border-radius:8px; border:1px solid #e6e9ef}
+.form-actions{display:flex; gap:10px; margin-top:12px}
+
+/* detail panel */
+.panel{position:sticky; top:20px; height:fit-content; padding:16px}
+.panel img{width:100%; height:160px; object-fit:cover; border-radius:8px; background:#f0f0f0}
+.panel-actions{display:flex; gap:10px; margin-top:12px}
+
+/* buttons */
+button{border:0; padding:10px 12px; border-radius:8px; cursor:pointer; font-weight:600}
+button.primary{background:var(--accent); color:#fff}
+button.muted{background:#f3f4f6; color:var(--dark)}
+button.danger{background:var(--danger); color:#fff}
+
+/* footer */
+.footer{padding:12px; text-align:center; color:var(--muted); margin-top:auto}
